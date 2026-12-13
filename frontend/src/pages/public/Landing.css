@@ -1,0 +1,26 @@
+.lp { overflow: hidden; }
+.lp-hero { position: relative; min-height: calc(100vh - 64px); display: flex; align-items: center; justify-content: center; text-align: center; perspective: 900px; }
+.lp-scene { position: absolute; inset: 0; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .2s; }
+.lp-tile { position: absolute; width: 13%; min-width: 150px; padding: 20px 12px; border-radius: 16px; color: white; background: linear-gradient(135deg, #4f46e5, #06b6d4); box-shadow: 0 20px 40px #0003; animation: float 6s ease-in-out infinite; }
+.lp-tile span { display: block; margin-top: 4px; font-size: 13px; opacity: .85; }
+.lp-content { position: relative; width: 100%; max-width: 760px; padding: 24px; }
+.lp-content h1 { font-size: clamp(40px, 7vw, 88px); line-height: 1.1; letter-spacing: -2px; }
+.lp-content em { font-style: normal; color: #4f46e5; }
+.lp-content p { margin-top: 20px; font-size: 18px; line-height: 1.6; }
+.lp-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.lp-btn { padding: 14px 28px; border-radius: 40px; background: white; box-shadow: 0 4px 14px #0002; transition: transform .25s; }
+.lp-btn.dark { background: #111; color: white; }
+.lp-btn:hover { transform: translateY(-4px); }
+.lp-section { max-width: 1100px; margin: 0 auto; padding: 60px 24px; text-align: center; }
+.lp-section h2 { font-size: 32px; margin-bottom: 32px; }
+.lp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+.lp-card { background: white; padding: 28px; border-radius: 20px; box-shadow: 0 10px 30px #0001; line-height: 1.6; }
+.lp-card h3 { margin-bottom: 10px; }
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity .7s, transform .4s; }
+.reveal.show { opacity: 1; transform: none; }
+.reveal.show:hover { transform: translateY(-8px); }
+.lp-footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 40px 24px; background: #111827; color: white; }
+.lp-footer span { padding: 8px 14px; border: 1px solid #ffffff33; border-radius: 30px; font-size: 14px; }
+
+@keyframes float { 50% { transform: translateY(-20px) rotate(4deg); } }
+@media (max-width: 1100px) { .lp-tile { display: none; } }
